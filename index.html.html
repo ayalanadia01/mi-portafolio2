@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Gamer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Nadia<span> Ayala</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Mi portafolio de <span class="highlight">Videojuegos</span></h1>
+            <p>Desarrollador de Videojuegos Indie & Diseñador Técnico.</p>
+            <a href="#proyectos" class="btn">Ver Mis Juegos</a>
+        </div>
+    </section>
+
+    <section id="proyectos" class="projects-section">
+        <h2>Mis <span class="highlight">Proyectos</span></h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="Scrath">Scrath</button>
+            <button class="filter-btn" data-filter="RPG MAKER">RPG MAKER</button>
+            <button class="filter-btn" data-filter="Unity">Unity</button>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-category="Scrath">
+                <div class="card-img" style="background-image: url('https://via.placeholder.com/400x250/111/ff003c?text=Project+Cyberpunk');"></div>
+                <div class="card-content">
+                    <h3>Lovely Dress-Up</h3>
+                    <p>Un juego de vestir con tematica cute.</p>
+                    <span class="badge">Scrath</span>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="RPG MAKER">
+                <div class="card-img" style="background-image: url('https://via.placeholder.com/400x250/111/00f0ff?text=Project+Shooter');"></div>
+                <div class="card-content">
+                    <h3>Shadow Assault</h3>
+                    <p>Shooter táctico en tercera persona con mecánicas de sigilo.</p>
+                    <span class="badge">RPG MAKER</span>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="Unity">
+                <div class="card-img" style="background-image: url('https://via.placeholder.com/400x250/111/39ff14?text=Project+Retro');"></div>
+                <div class="card-content">
+                    <h3>Lovely Dress-Up</h3>
+                    <p>Un juego de vestir con tematica cute.</p>
+                    <span class="badge">Unity</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <h2>¿Tienes un <span class="highlight">Proyecto?</span></h2>
+        <p>¡Hablemos! Estoy disponible para ofertas de trabajo y colaboraciones.</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Tu Nombre" required>
+            <input type="email" placeholder="Tu Correo" required>
+            <textarea placeholder="Cuéntame sobre tu juego..." rows="5" required></textarea>
+            <button type="submit" class="btn">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GG.Dev. Hecho con 🕹️ para desarrolladores.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
